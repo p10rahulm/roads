@@ -3,6 +3,8 @@
 
 old_files/
 venv/
+.venv/
+.DS_Store
 
 .idea/*
 Backups/
